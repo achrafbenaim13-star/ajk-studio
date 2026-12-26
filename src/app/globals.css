@@ -1,0 +1,1147 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Design tokens ───────────────────────── */
+@theme {
+  --color-ink: #08090b;
+  --color-ink-2: #111318;
+  --color-ink-3: #171a20;
+  --color-paper: #f5f5f2;
+  --color-mute: #969ba5;
+  --color-lime: #c6ff3b;
+  --color-lime-soft: #e3ff9d;
+  --color-line: rgb(255 255 255 / 0.09);
+  --color-line-strong: rgb(255 255 255 / 0.17);
+
+  --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* The two largest sizes stop growing where .container-x does (1760px), so a word that
+     fits its column there fits on any wider screen. Their minimums let the longest words
+     fit a 320px screen: "INDEPENDIENTES" is 7.61em wide, "CONSTRUYAMOS" 7.85em (the lg
+     minimum only gives way below ~350px). */
+  --text-display-xl: clamp(2.3rem, 11.4vw, 12.5rem);
+  --text-display-xl--line-height: 0.84;
+  --text-display-lg: clamp(min(2.5rem, (100vw - 2rem) / 8), 8.2vw, 9rem);
+  --text-display-lg--line-height: 0.88;
+  --text-display-md: clamp(2.1rem, 5.4vw, 6rem);
+  --text-display-md--line-height: 0.92;
+  --text-display-sm: clamp(1.75rem, 3.4vw, 3.6rem);
+  --text-display-sm--line-height: 1;
+  --text-lead: clamp(1.08rem, 1.35vw, 1.42rem);
+  --text-lead--line-height: 1.5;
+
+  --breakpoint-3xl: 112rem;
+}
+
+:root {
+  --header-h: 4.25rem;
+}
+@media (min-width: 48rem) {
+  :root {
+    --header-h: 5.5rem;
+  }
+}
+
+/* ───────────────────────── Base ───────────────────────── */
+@layer base {
+  html {
+    background: var(--color-ink);
+    color-scheme: dark;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: rgb(255 255 255 / 0.22) transparent;
+    scrollbar-width: thin;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-lime);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  img,
+  canvas,
+  video,
+  svg {
+    display: block;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* ───────────────────────── Utilities ───────────────────────── */
+@utility container-x {
+  width: 100%;
+  max-width: 1760px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4.2vw, 3.75rem);
+}
+
+@utility label {
+  font-size: 0.6875rem;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@utility display {
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+
+@utility serif-accent {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+/* Animated underline: grows from the left on hover / focus. */
+@utility link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.6s var(--ease-expo);
+  padding-bottom: 0.15em;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-current="page"],
+  :is(a, button):hover > &,
+  :is(a, button):focus-visible > & {
+    background-size: 100% 1px;
+  }
+}
+
+@utility hairline {
+  border-color: var(--color-line);
+}
+
+/* Fine film grain, static: depth without costing frames. */
+@utility grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* ───────────────────────── Lenis ───────────────────────── */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* ───────────────────────── Motion helpers ───────────────────────── */
+/* Elements revealed by GSAP start hidden only when JS is on (html.js, set in <head>).
+   Once a component takes control it adds [data-reveal-ready]; if the bundle never
+   runs, the safety animation shows everything after a few seconds. */
+html.js [data-reveal] {
+  opacity: 0;
+}
+html.js [data-reveal]:not([data-reveal-ready]) {
+  animation: reveal-safety 0.6s ease 3.5s forwards;
+}
+@keyframes reveal-safety {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Line masks, SplitText's (.split-line-mask) and EnterLines' (.enter-line): room above and
+   below the line box, or the tight display leading cuts the accents on capitals (Ó, É, Á)
+   and the descenders of g, p and j. The bottom margin is deeper than the padding because
+   adjacent margins collapse to the larger one: lines stay 0.12em further apart than their
+   line height, as they always have. The last line's margin equals its padding, so what
+   follows the heading doesn't move. Masks clip vertically only: italic overhangs are never
+   cut, and a word too wide for its column shows instead of hiding (the e2e suite checks
+   that every word fits). */
+.split-line-mask,
+.enter-line {
+  padding-block: 0.2em;
+  margin-block: -0.2em -0.28em;
+}
+.split-line-mask:last-child,
+.enter-line:last-child {
+  margin-bottom: -0.2em;
+}
+.split-line-mask {
+  overflow: visible clip !important; /* SplitText sets overflow: clip inline */
+}
+
+/* ───────────────────────── Entrances ───────────────────────── */
+/* Content on screen when a page opens (components/animations/Enter.tsx). Pure CSS, so
+   it never waits for JavaScript. On a first visit it starts as the intro lifts. */
+[data-enter] {
+  --enter-intro: 0s;
+}
+html:not(.intro-seen) [data-enter-intro] {
+  --enter-intro: 0.7s;
+}
+[data-enter='block'],
+[data-enter='items'] > *,
+.enter-line > * {
+  animation: enter-rise 1.15s var(--ease-expo) both;
+  animation-delay: calc(var(--enter-delay, 0s) + var(--enter-intro) + var(--enter-i, 0) * var(--enter-stagger, 0.08s));
+}
+[data-enter='items'] > :nth-child(2) { --enter-i: 1; }
+[data-enter='items'] > :nth-child(3) { --enter-i: 2; }
+[data-enter='items'] > :nth-child(4) { --enter-i: 3; }
+[data-enter='items'] > :nth-child(5) { --enter-i: 4; }
+[data-enter='items'] > :nth-child(n + 6) { --enter-i: 5; }
+.enter-line {
+  display: block;
+  overflow: hidden;
+}
+@supports (overflow: clip) {
+  .enter-line {
+    overflow: visible clip;
+  }
+}
+.enter-line > * {
+  display: block;
+  animation-name: enter-line;
+  animation-duration: 1.25s;
+}
+@keyframes enter-rise {
+  /* From 1 % rather than 0: Chrome's LCP skips content painted at opacity 0 and then
+     registers it at its next repaint, e.g. a hover, which reported LCPs of 10 s for things
+     on screen within 2 s. At 1 % the fade looks the same and LCP counts the content when it
+     is first painted. When it can be read is what scripts/measure-vitals.mjs calls "visible". */
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, var(--enter-y, 36px), 0);
+  }
+}
+@keyframes enter-line {
+  /* The extra 0.4em clears the mask's padding and the glyphs' ink above tight line boxes. */
+  from {
+    transform: translate3d(0, calc(100% + 0.4em), 0);
+  }
+}
+
+/* ───────────────────────── Deferred sections ───────────────────────── */
+/* Long pages mark the sections below the fold with data-defer-render: until hydration
+   the browser skips their layout and paint, so the first frame (and the entrances above)
+   comes sooner on slow phones. Hydrated.tsx lifts it before any script measures the page,
+   so ScrollTrigger always sees the real layout. Without JavaScript nothing is deferred. */
+html.js:not(.hydrated) [data-defer-render] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto var(--defer-h, 1200px);
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes scroll-hint {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  55% {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+
+/* ───────────────────────── Skip link ───────────────────────── */
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 200;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: var(--color-lime);
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transform: translateY(-220%);
+  transition: transform 0.3s var(--ease-expo);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* ───────────────────────── Header ───────────────────────── */
+.site-header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  transition:
+    transform 0.8s var(--ease-expo),
+    background-color 0.5s ease,
+    border-color 0.5s ease,
+    backdrop-filter 0.5s ease;
+}
+.site-header[data-scrolled="true"] {
+  background: rgb(8 9 11 / 0.72);
+  border-bottom-color: var(--color-line);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+}
+.site-header[data-hidden="true"] {
+  transform: translateY(-101%);
+}
+
+/* ───────────────────────── Mobile menu ───────────────────────── */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-ink);
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    clip-path 0.8s var(--ease-quart),
+    visibility 0s linear 0.8s;
+}
+.mobile-menu[data-open="true"] {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path 0.8s var(--ease-quart),
+    visibility 0s;
+}
+.mobile-menu__link > * {
+  transform: translateY(110%);
+  transition: transform 0.9s var(--ease-expo);
+}
+.mobile-menu[data-open="true"] .mobile-menu__link > * {
+  transform: none;
+  transition-delay: calc(0.28s + var(--i, 0) * 0.06s);
+}
+.mobile-menu__foot {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.mobile-menu[data-open="true"] .mobile-menu__foot {
+  opacity: 1;
+  transition: opacity 0.8s ease 0.55s;
+}
+
+/* ───────────────────────── Buttons ───────────────────────── */
+.btn-roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.25;
+  padding-block: 0.1em;
+}
+.btn-roll__a,
+.btn-roll__b {
+  display: block;
+  white-space: nowrap;
+  transition: transform 0.7s var(--ease-expo);
+}
+.btn-roll__b {
+  position: absolute;
+  inset: 0.1em 0 auto;
+  transform: translateY(115%);
+}
+:is(a, button):is(:hover, :focus-visible) .btn-roll__a {
+  transform: translateY(-115%);
+}
+:is(a, button):is(:hover, :focus-visible) .btn-roll__b {
+  transform: none;
+}
+
+/* ───────────────────────── Footer ───────────────────────── */
+.footer-cta {
+  color: var(--color-paper);
+  transition: color 0.5s ease;
+}
+.footer-cta:hover,
+.footer-cta:focus-visible {
+  color: var(--color-lime);
+}
+.footer-cta__arrow {
+  display: block;
+  width: 0.62em;
+  height: 0.62em;
+  transition: transform 0.8s var(--ease-expo);
+}
+.footer-cta:hover .footer-cta__arrow {
+  transform: rotate(45deg);
+}
+.footer-mark {
+  margin-bottom: -0.6%;
+}
+
+/* ───────────────────────── Scroll progress ───────────────────────── */
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 70;
+  height: 2px;
+  background: var(--color-lime);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* ───────────────────────── Page transition ───────────────────────── */
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 85;
+  display: grid;
+  place-items: center;
+  background: var(--color-ink-2);
+  color: var(--color-paper);
+  visibility: hidden;
+  clip-path: inset(100% 0 0 0);
+}
+html.is-transitioning .page-curtain {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+}
+.page-curtain__mark {
+  width: min(34vw, 8.5rem);
+}
+.page-curtain__line {
+  fill: var(--color-lime);
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: curtain-line 1.4s var(--ease-quart) infinite;
+}
+@keyframes curtain-line {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+  50.1% {
+    transform-origin: right center;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right center;
+  }
+}
+
+/* ───────────────────────── Cursor ───────────────────────── */
+.cursor {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+}
+html:not(.has-cursor) .cursor {
+  display: none;
+}
+html.has-cursor,
+html.has-cursor * {
+  cursor: none !important;
+}
+html.has-cursor :is(input:not([type="checkbox"]):not([type="radio"]), textarea) {
+  cursor: text !important;
+}
+html.has-cursor select {
+  cursor: pointer !important;
+}
+.cursor__dot,
+.cursor__ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-radius: 999px;
+  translate: -50% -50%;
+  will-change: transform;
+  transition: opacity 0.3s ease;
+}
+.cursor__dot {
+  width: 6px;
+  height: 6px;
+  background: var(--color-paper);
+}
+.cursor__ring {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgb(245 245 242 / 0.32);
+  transition:
+    width 0.55s var(--ease-expo),
+    height 0.55s var(--ease-expo),
+    background-color 0.4s ease,
+    border-color 0.4s ease,
+    opacity 0.3s ease,
+    scale 0.3s var(--ease-expo);
+}
+.cursor__label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.cursor[data-visible="false"] :is(.cursor__dot, .cursor__ring) {
+  opacity: 0;
+}
+.cursor[data-mode="link"] .cursor__ring {
+  width: 58px;
+  height: 58px;
+  border-color: var(--color-lime);
+}
+.cursor[data-mode="view"] .cursor__ring {
+  width: 104px;
+  height: 104px;
+  background: var(--color-lime);
+  border-color: var(--color-lime);
+}
+.cursor[data-mode="view"] .cursor__label {
+  opacity: 1;
+}
+.cursor[data-mode="view"] .cursor__dot,
+.cursor[data-mode="dot"] .cursor__ring,
+.cursor[data-mode="text"] :is(.cursor__dot, .cursor__ring) {
+  opacity: 0;
+}
+.cursor[data-down="true"] .cursor__ring {
+  scale: 0.86;
+}
+
+/* ───────────────────────── Floating WhatsApp button ───────────────────────── */
+/* Three layers, so their transforms never fight: .wa-float steps aside while a form, a
+   closing call to action or the footer passes under it (data-hidden, set by KeepClear),
+   .wa-float__inner plays the entrance and .wa-float__button lifts on hover. It sits over the
+   header (50) and under the mobile menu (60), the page curtain (85) and the intro (90). */
+.wa-float {
+  /* WhatsApp's green, a touch deeper than #25d366 so the white glyph gets 3.1:1 instead of 2:1. */
+  --wa-green: #1da851;
+  --wa-size: 3.25rem;
+  position: fixed;
+  right: max(1rem, calc(env(safe-area-inset-right, 0px) + 0.75rem));
+  bottom: max(1rem, calc(env(safe-area-inset-bottom, 0px) + 0.75rem));
+  z-index: 55;
+  width: var(--wa-size);
+  height: var(--wa-size);
+  transition:
+    opacity 0.4s var(--ease-expo),
+    transform 0.4s var(--ease-expo),
+    visibility 0s;
+}
+.wa-float[data-hidden="true"]:not(:focus-within) {
+  opacity: 0;
+  transform: translate3d(0, 0.75rem, 0) scale(0.92);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.25s var(--ease-expo),
+    transform 0.25s var(--ease-expo),
+    visibility 0s linear 0.25s;
+}
+/* Until KeepClear has looked at the page (it runs on hydration) the button stays out, since
+   the hero's own buttons may be in its corner. Should that never happen, it shows up anyway. */
+html.js .wa-float:not([data-hidden]) {
+  opacity: 0;
+  pointer-events: none;
+  animation: wa-float-safety 0.4s var(--ease-expo) 4s forwards;
+}
+@keyframes wa-float-safety {
+  to {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+@media (min-width: 48rem) {
+  .wa-float {
+    --wa-size: 3.5rem;
+    right: max(1.5rem, calc(env(safe-area-inset-right, 0px) + 1rem));
+    bottom: max(1.5rem, calc(env(safe-area-inset-bottom, 0px) + 1rem));
+  }
+}
+.wa-float__inner {
+  position: relative;
+  height: 100%;
+  animation: wa-float-in 0.8s var(--ease-expo) 0.9s both;
+}
+/* On a first visit it waits for the intro to lift. */
+html:not(.intro-seen) .wa-float__inner {
+  animation-delay: 1.9s;
+}
+@keyframes wa-float-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1rem, 0) scale(0.9);
+  }
+}
+.wa-float__button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--wa-green);
+  color: #fff;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.22),
+    0 10px 24px -10px rgb(0 0 0 / 0.75),
+    0 2px 6px rgb(0 0 0 / 0.35);
+  transition: transform 0.4s var(--ease-expo);
+}
+.wa-float__button::before,
+.wa-float__button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+/* The hover shadow is a layer of its own: fading it in is cheaper than animating box-shadow. */
+.wa-float__button::before {
+  box-shadow:
+    0 18px 36px -12px rgb(29 168 81 / 0.7),
+    0 8px 18px -8px rgb(0 0 0 / 0.6);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-expo);
+}
+/* The attention cue: two soft ripples a few seconds after the page opens, then never again. */
+.wa-float__button::after {
+  border: 2px solid var(--wa-green);
+  opacity: 0;
+  animation: wa-float-ripple 1.6s var(--ease-expo) 4.6s 2;
+}
+@keyframes wa-float-ripple {
+  from {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+.wa-float__icon {
+  width: 54%;
+  height: 54%;
+  fill: currentColor;
+}
+.wa-float__button:focus-visible {
+  border-radius: 999px; /* the base focus style squares the corners */
+  outline-offset: 4px;
+}
+.wa-float__button:focus-visible::before {
+  opacity: 1;
+}
+.wa-float__button:active {
+  transform: scale(0.97);
+  transition-duration: 0.16s;
+}
+.wa-float__tip {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .wa-float__button:hover {
+    transform: translate3d(0, -3px, 0) scale(1.06);
+  }
+  .wa-float__button:hover:active {
+    transform: translate3d(0, -1px, 0) scale(1.02);
+  }
+  .wa-float__button:hover::before {
+    opacity: 1;
+  }
+}
+/* The tooltip is for desktop only: on a phone, a tap opens WhatsApp straight away. */
+@media (hover: hover) and (pointer: fine) and (min-width: 48rem) {
+  .wa-float__tip {
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 0.75rem);
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--color-line-strong);
+    border-radius: 999px;
+    background: var(--color-ink-2);
+    color: var(--color-paper);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    box-shadow: 0 14px 30px -14px rgb(0 0 0 / 0.8);
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 -50%;
+    transform: translate3d(0.375rem, 0, 0) scale(0.97);
+    transform-origin: right center;
+    transition:
+      opacity 0.15s ease-out,
+      transform 0.15s var(--ease-expo),
+      visibility 0s linear 0.15s;
+  }
+  .wa-float__tip::before {
+    content: "";
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: 999px;
+    background: var(--color-lime);
+  }
+  .wa-float__button:is(:hover, :focus-visible) + .wa-float__tip {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition:
+      opacity 0.2s var(--ease-expo) 0.12s,
+      transform 0.2s var(--ease-expo) 0.12s,
+      visibility 0s linear 0.12s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-float__inner,
+  .wa-float__button::after {
+    animation: none;
+  }
+  /* :hover:active inside :is() lifts the specificity over the press rule above. */
+  .wa-float__button:is(:hover, :active, :hover:active) {
+    transform: none;
+  }
+}
+@media print {
+  .wa-float {
+    display: none;
+  }
+}
+
+/* ───────────────────────── Intro (first visit only) ───────────────────────── */
+/* The curtain lifts as two opposite translations, the panel up and its contents down, so
+   the mark stays put while the edge sweeps over it. Transforms run on the compositor (a
+   clip-path wipe doesn't), so a busy main thread, e.g. hydration on a slow phone, can't
+   stall it. */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  overflow: hidden;
+  background: var(--color-ink);
+  pointer-events: none;
+  animation: intro-out 0.7s var(--ease-quart) 0.7s forwards;
+}
+.intro__inner {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  animation: intro-hold 0.7s var(--ease-quart) 0.7s forwards;
+}
+.intro__mark {
+  width: min(46vw, 15rem);
+  overflow: visible;
+}
+.intro__glyph {
+  fill: var(--color-paper);
+  fill-opacity: 0;
+  stroke: var(--color-paper);
+  stroke-width: 1.2;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation:
+    intro-draw 0.6s var(--ease-expo) forwards,
+    intro-fill 0.38s ease 0.4s forwards;
+}
+.intro__glyph:nth-child(2) {
+  animation-delay: 0.06s, 0.46s;
+}
+.intro__line {
+  fill: var(--color-lime);
+  transform-box: fill-box;
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: intro-line 0.5s var(--ease-expo) 0.3s forwards;
+}
+@keyframes intro-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes intro-fill {
+  to {
+    fill-opacity: 1;
+  }
+}
+@keyframes intro-line {
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes intro-out {
+  to {
+    transform: translate3d(0, -100%, 0);
+  }
+}
+@keyframes intro-hold {
+  to {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+html.intro-seen .intro {
+  display: none;
+}
+
+/* ───────────────────────── Sculpture stage ───────────────────────── */
+/* Poster first, WebGL canvas cross-faded on top once its first frames are ready.
+   --stage-x/y/size place the poster exactly where the canvas draws the sculpture. */
+@layer components {
+  .stage {
+    --stage-p: 0;
+    overflow: hidden;
+    pointer-events: none;
+    contain: layout paint;
+  }
+  .stage__body {
+    position: absolute;
+    inset: 0;
+    transform-origin: var(--stage-x) var(--stage-y);
+    animation: stage-in 1.9s var(--ease-expo) 0.15s both;
+  }
+  html:not(.intro-seen) .stage__body {
+    animation-delay: 0.85s;
+  }
+  .stage__halo,
+  .stage__poster {
+    position: absolute;
+    left: var(--stage-x);
+    top: var(--stage-y);
+    aspect-ratio: 1;
+    translate: -50% -50%;
+  }
+  .stage__halo {
+    width: calc(var(--stage-size) * 1.2);
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(198 255 59 / 0.075), rgb(198 255 59 / 0.025) 52%, transparent);
+  }
+  .stage[data-track="hero"] .stage__halo {
+    opacity: clamp(0, calc(1 - var(--stage-p) * 4), 1);
+  }
+  .stage__poster {
+    width: var(--stage-size);
+    transition:
+      opacity 1s ease,
+      visibility 0s;
+  }
+  .stage__poster-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.7s ease;
+  }
+  .stage__poster-img.is-current {
+    opacity: 1;
+  }
+  .stage__canvas {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1s ease;
+  }
+  .stage[data-ready="true"] .stage__canvas {
+    opacity: 1;
+  }
+  .stage[data-ready="true"] .stage__poster {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 1s ease,
+      visibility 0s linear 1s;
+  }
+  /* Same switch as the canvas layout: narrow or portrait screens. */
+  @media (max-width: 767px), (max-aspect-ratio: 9/10) {
+    .stage__body {
+      transform-origin: var(--stage-x-m) var(--stage-y-m);
+    }
+    .stage__halo,
+    .stage__poster {
+      left: var(--stage-x-m);
+      top: var(--stage-y-m);
+    }
+    .stage__poster {
+      width: var(--stage-size-m);
+    }
+    .stage__halo {
+      width: calc(var(--stage-size-m) * 1.2);
+    }
+  }
+}
+@keyframes stage-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+/* On narrow screens the manifesto text runs over the sculpture: it dims while the text passes. */
+@media (max-width: 767px), (max-aspect-ratio: 9/10) {
+  .stage[data-track="hero"] {
+    opacity: clamp(0.2, calc(1.55 - var(--stage-p) * 2.4), 1);
+  }
+}
+/* Without WebGL the hero poster scrolls away with the hero instead of following the story. */
+.stage[data-track="hero"][data-quality="off"] {
+  position: absolute;
+  inset: 0 0 auto;
+}
+
+/* ───────────────────────── Services rows ───────────────────────── */
+.service-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 1rem;
+  padding-block: 1.6rem;
+  isolation: isolate;
+}
+.service-row::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(-1 * min(2vw, 1.5rem));
+  z-index: -1;
+  border-radius: 4px;
+  background: var(--color-ink-2);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.7s var(--ease-expo);
+}
+.service-row:is(:hover, :focus-visible)::before {
+  transform: scaleY(1);
+  transform-origin: top;
+}
+.service-row__title {
+  /* Below ~360px the minimum gives way, so "AUTOMATIZACIÓN" (8.35em) fits its column. */
+  font-size: clamp(min(1.55rem, (100vw - 8rem) / 8.7), 3.7vw, 3.5rem);
+  line-height: 0.95;
+  transition: transform 0.8s var(--ease-expo);
+}
+.service-row:is(:hover, :focus-visible) .service-row__title {
+  transform: translateX(0.6rem);
+}
+.service-row__text {
+  grid-column: 2 / 4;
+  margin-top: 0.75rem;
+  max-width: 28rem;
+}
+.service-row__arrow {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--color-mute);
+  transition:
+    transform 0.7s var(--ease-expo),
+    color 0.4s ease;
+}
+.service-row:is(:hover, :focus-visible) .service-row__arrow {
+  transform: rotate(45deg);
+  color: var(--color-lime);
+}
+@media (min-width: 48rem) {
+  .service-row {
+    grid-template-columns: 5rem minmax(0, 1.15fr) minmax(0, 1fr) 3rem;
+    padding-block: 2.25rem;
+  }
+  .service-row__text {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 0;
+  }
+  .service-row__arrow {
+    grid-column: 4;
+  }
+}
+
+/* ───────────────────────── Process ───────────────────────── */
+.process__step {
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
+  column-gap: 1rem;
+  padding: 2rem 0 2rem 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+  transition: opacity 0.7s ease;
+}
+.process__step:last-of-type {
+  border-bottom: 0;
+}
+.process__index {
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(245 245 242 / 0.45);
+  transition:
+    color 0.6s ease,
+    -webkit-text-stroke-color 0.6s ease;
+}
+.process__title {
+  /* Below ~390px the minimum gives way, so "ACOMPAÑAMIENTO" (9.1em) fits its column. */
+  font-size: clamp(min(1.6rem, (100vw - 8rem) / 9.5), 2.9vw, 3rem);
+  line-height: 0.95;
+}
+.process[data-animated="true"] .process__step:not(.is-on) {
+  opacity: 0.3;
+}
+.process__step.is-on .process__index {
+  color: var(--color-lime);
+  -webkit-text-stroke-color: var(--color-lime);
+}
+@media (min-width: 48rem) {
+  .process__step {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    padding: 2.75rem 0 2.75rem 2.5rem;
+  }
+}
+
+/* ───────────────────────── Marquee ───────────────────────── */
+.marquee {
+  overflow: hidden;
+}
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 46s linear infinite;
+}
+.marquee__group {
+  display: flex;
+  flex-shrink: 0;
+}
+.marquee__item {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  padding-right: 0.45em;
+  font-size: clamp(2.2rem, 6.2vw, 6.4rem);
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(245 245 242 / 0.3);
+}
+.marquee__star {
+  color: var(--color-lime);
+  -webkit-text-stroke: 0;
+  font-size: 0.4em;
+}
+
+/* Pages with their own closing call to action skip the footer's. */
+body:has([data-page-cta]) .footer-cta-block {
+  display: none;
+}
+body:has([data-page-cta]) .footer-cta-block + * {
+  border-top-color: transparent;
+}
+
+/* ───────────────────────── Reduced motion ───────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .intro {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  html.js [data-reveal] {
+    opacity: 1;
+  }
+  [data-enter='block'],
+  [data-enter='items'] > *,
+  .enter-line > * {
+    animation: none !important;
+  }
+}

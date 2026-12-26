@@ -1,0 +1,275 @@
+{
+  "images": {
+    "bribbon-desktop": {
+      "src": "/projects/bribbon-desktop.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-events": {
+      "src": "/projects/bribbon-events.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/eventos",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-featured": {
+      "src": "/projects/bribbon-featured.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-film": {
+      "src": "/projects/bribbon-film.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-menu": {
+      "src": "/projects/bribbon-menu.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/carta",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-mobile": {
+      "src": "/projects/bribbon-mobile.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-mobile-booking": {
+      "src": "/projects/bribbon-mobile-booking.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/reservas",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-mobile-menu": {
+      "src": "/projects/bribbon-mobile-menu.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/carta",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-room": {
+      "src": "/projects/bribbon-room.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/reservas",
+      "capturedAt": "2026-10-19"
+    },
+    "bribbon-set-menu": {
+      "src": "/projects/bribbon-set-menu.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://bribbonupload.vercel.app/menu-del-dia",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-desktop": {
+      "src": "/projects/goat-desktop.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-faq": {
+      "src": "/projects/goat-faq.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-layers": {
+      "src": "/projects/goat-layers.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-location": {
+      "src": "/projects/goat-location.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-menu": {
+      "src": "/projects/goat-menu.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-mobile": {
+      "src": "/projects/goat-mobile.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-mobile-menu": {
+      "src": "/projects/goat-mobile-menu.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-mobile-nav": {
+      "src": "/projects/goat-mobile-nav.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-more": {
+      "src": "/projects/goat-more.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "goat-sharing": {
+      "src": "/projects/goat-sharing.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://goat-burger-bar-demo.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-booking": {
+      "src": "/projects/perretosa-booking.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/reservas",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-contact": {
+      "src": "/projects/perretosa-contact.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/contacto",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-desktop": {
+      "src": "/projects/perretosa-desktop.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-dishes": {
+      "src": "/projects/perretosa-dishes.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-menu": {
+      "src": "/projects/perretosa-menu.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/carta",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-mobile": {
+      "src": "/projects/perretosa-mobile.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-mobile-booking": {
+      "src": "/projects/perretosa-mobile-booking.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/reservas",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-mobile-menu": {
+      "src": "/projects/perretosa-mobile-menu.webp",
+      "width": 1080,
+      "height": 2337,
+      "device": "mobile",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/carta",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-rice": {
+      "src": "/projects/perretosa-rice.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/carta",
+      "capturedAt": "2026-10-19"
+    },
+    "perretosa-signature": {
+      "src": "/projects/perretosa-signature.webp",
+      "width": 2400,
+      "height": 1500,
+      "device": "desktop",
+      "fullPage": false,
+      "source": "https://laperretosa-web.vercel.app/",
+      "capturedAt": "2026-10-19"
+    }
+  },
+  "generatedAt": "2026-10-19T15:51:43.342Z"
+}

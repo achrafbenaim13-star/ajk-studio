@@ -1,0 +1,428 @@
+{
+  "Meta": {
+    "siteName": "AJK Studio",
+    "ogLocale": "en_US",
+    "homeTitle": "AJK Studio — Independent Digital Design & Development Studio",
+    "homeDescription": "Independent creative studio crafting premium websites, interactive experiences and digital solutions. Design, development and 3D, from Spain.",
+    "workTitle": "Work",
+    "workDescription": "Selected projects by AJK Studio: real websites designed and developed end to end, with live links and case studies.",
+    "servicesTitle": "Services",
+    "servicesDescription": "Web design and development, ecommerce, interactive 3D experiences, booking systems and business automation by AJK Studio.",
+    "aboutTitle": "About",
+    "aboutDescription": "AJK Studio is an independent digital studio by Achraf Benaim and Juan Kepa Pérez, focused on distinctive websites and interactive digital experiences.",
+    "contactTitle": "Contact",
+    "contactDescription": "Tell us about your project: a website, an online store, a 3D experience, a booking system or an automation.",
+    "legalTitle": "Legal notice",
+    "legalDescription": "Legal notice of the AJK Studio website.",
+    "privacyTitle": "Privacy policy",
+    "privacyDescription": "How the AJK Studio website handles personal data.",
+    "notFoundTitle": "Page not found",
+    "caseStudy": "Case study"
+  },
+  "Common": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "switchLanguage": "Ver en español",
+    "startProject": "Start a project",
+    "getQuote": "Get a quote",
+    "exploreWork": "Explore our work",
+    "letsTalk": "Let's talk",
+    "viewCase": "View case study",
+    "visitSite": "Visit live site",
+    "allProjects": "All projects",
+    "backToTop": "Back to top",
+    "newTab": "opens in a new tab",
+    "view": "View",
+    "open": "Open",
+    "home": "Home",
+    "loading": "Loading",
+    "status": {
+      "demo": "Demo project",
+      "concept": "Concept project",
+      "own": "Own product",
+      "client": "Client project"
+    },
+    "coverAlt": "{name}: home page of the live website"
+  },
+  "Nav": {
+    "label": "Main",
+    "work": "Work",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "eyebrow": "Independent Digital Design & Development Studio",
+    "line1": "We build",
+    "line2": "digital",
+    "line3": "experiences.",
+    "subtitle": "Independent creative studio crafting premium websites, interactive experiences and digital solutions.",
+    "location": "Based in Spain",
+    "languages": "Working in English & Spanish",
+    "scroll": "Scroll",
+    "visualLabel": "Abstract sculpture formed by the letters A, B and H"
+  },
+  "Manifesto": {
+    "label": "The studio",
+    "title1": "More than",
+    "title2": "websites.",
+    "body": "We combine design, technology and strategy to create distinctive digital experiences.",
+    "pillars": {
+      "design": {
+        "title": "Design",
+        "text": "Art direction, interfaces and motion with a clear point of view, shaped around your brand."
+      },
+      "technology": {
+        "title": "Technology",
+        "text": "Fast, accessible builds with modern frameworks, real-time 3D and clean, maintainable code."
+      },
+      "strategy": {
+        "title": "Strategy",
+        "text": "Structure, content and calls to action planned around what your visitors need to find and do."
+      }
+    }
+  },
+  "SelectedWork": {
+    "label": "Selected work",
+    "title1": "Selected",
+    "title2": "work",
+    "intro": "Recent projects, each one live and open to explore."
+  },
+  "ServicesTeaser": {
+    "label": "Services",
+    "title1": "What",
+    "title2": "we do",
+    "intro": "From the first sketch to launch: one studio for design, development and everything in between.",
+    "cta": "Explore services",
+    "items": {
+      "webDesign": {
+        "title": "Web Design",
+        "text": "Art direction, UX and interface design for brands that want a look of their own."
+      },
+      "webDevelopment": {
+        "title": "Web Development",
+        "text": "Fast, accessible, SEO-ready websites built with Next.js and modern tooling."
+      },
+      "ecommerce": {
+        "title": "Ecommerce",
+        "text": "Online stores with considered product pages, clear checkout flows and room to grow."
+      },
+      "interactive3d": {
+        "title": "Interactive 3D",
+        "text": "Real-time 3D, WebGL scenes and motion that turn a visit into an experience."
+      },
+      "booking": {
+        "title": "Booking Systems",
+        "text": "Appointment and reservation flows connected to your real availability."
+      },
+      "automation": {
+        "title": "Digital Automation",
+        "text": "Forms, emails and workflows that take repetitive tasks off your plate."
+      }
+    }
+  },
+  "Process": {
+    "label": "Process",
+    "title1": "How",
+    "title2": "we work",
+    "intro": "A clear process in six steps, so you always know what comes next.",
+    "steps": {
+      "discovery": {
+        "title": "Discovery",
+        "text": "We listen first: your business, your audience, your goals and the references you love."
+      },
+      "strategy": {
+        "title": "Strategy",
+        "text": "We define structure, content and priorities before a single pixel is drawn."
+      },
+      "design": {
+        "title": "Design",
+        "text": "Art direction and interface design, reviewed together until it feels unmistakably yours."
+      },
+      "development": {
+        "title": "Development",
+        "text": "Clean, fast and accessible code, with animation and 3D only where they add value."
+      },
+      "launch": {
+        "title": "Launch",
+        "text": "Testing on real devices, SEO foundations, analytics and a careful go-live."
+      },
+      "support": {
+        "title": "Support",
+        "text": "After launch we stay close: adjustments, improvements and new features when you need them."
+      }
+    }
+  },
+  "AboutTeaser": {
+    "label": "The name",
+    "title1": "Three initials.",
+    "title2": "One form.",
+    "body": "AJK stands for Achraf and Juan Kepa. The studio carries both our names and one simple belief: every brand deserves a digital presence designed with intention and built with care.",
+    "sculpture": "The sculpture on this page is a single object. From the front it reads A, from above J, and from the side K.",
+    "views": {
+      "a": {
+        "name": "Achraf",
+        "view": "Front view"
+      },
+      "j": {
+        "name": "Juan",
+        "view": "Top view"
+      },
+      "k": {
+        "name": "Kepa",
+        "view": "Side view"
+      }
+    },
+    "cta": "About the studio"
+  },
+  "ContactCta": {
+    "label": "Next step",
+    "title1": "Let's create",
+    "title2": "something",
+    "title3": "exceptional.",
+    "body": "Tell us about your idea and we'll reply personally with the next steps.",
+    "primary": "Start your project",
+    "marquee": [
+      "Web design",
+      "Development",
+      "Interactive 3D",
+      "Ecommerce",
+      "Booking systems",
+      "Automation"
+    ],
+    "emailLead": "Or write to us directly:"
+  },
+  "Footer": {
+    "ctaLabel": "Have a project in mind?",
+    "ctaTitle": "Let's talk",
+    "tagline": "We create digital experiences that stand out.",
+    "studio": "Independent digital design & development studio, based in Spain.",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "social": "Social",
+    "legal": "Legal",
+    "localTime": "Local time in Spain",
+    "rights": "All rights reserved.",
+    "legalNotice": "Legal notice",
+    "privacy": "Privacy"
+  },
+  "WhatsApp": {
+    "label": "Message us on WhatsApp",
+    "tooltip": "Let's talk about your project",
+    "message": "Hi, I've visited the AJK Studio website and I'd like to request information about your services."
+  },
+  "Work": {
+    "label": "Work",
+    "title": "Work",
+    "intro": "A selection of recent projects: real websites designed and developed end to end, each one live and open to explore.",
+    "note": "Demo projects are proposals built for real businesses and published as working demos. They are labelled as such.",
+    "year": "Year",
+    "category": "Category",
+    "status": "Status",
+    "location": "Location",
+    "ctaTitle1": "Your project",
+    "ctaTitle2": "could be next.",
+    "ctaBody": "Tell us what you're building. We'll come back with ideas and a clear proposal."
+  },
+  "Project": {
+    "back": "All projects",
+    "overview": "Overview",
+    "challenge": "Challenge",
+    "approach": "Approach",
+    "visual": "Visual experience",
+    "visualIntro": "Real screenshots of the live website, captured on desktop and mobile.",
+    "features": "Features",
+    "featuresNote": "Each of these can be checked on the live site.",
+    "technologies": "Technologies",
+    "technologiesNote": "Confirmed in the project's code or detected on the live site.",
+    "role": "Our role",
+    "client": "Project",
+    "category": "Category",
+    "year": "Year",
+    "status": "Status",
+    "location": "Location",
+    "website": "Website",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "fullPage": "Full page",
+    "fullPageHint": "Scroll to browse the full home page",
+    "capturedOn": "Screenshot of the live site · {date}",
+    "liveTitle": "See it live",
+    "liveBody": "The best way to judge a website is to use it. Open {host} and explore.",
+    "liveCta": "Visit the live website",
+    "nextProject": "Next project",
+    "preview": "Live preview",
+    "previewIntro": "The live website, running inside this page. Browse it here or open it in a new tab.",
+    "previewLoad": "Load the live site",
+    "previewLoadNote": "Loads {host} inside this page.",
+    "previewLoading": "Loading {host}…",
+    "previewBlocked": "{host} doesn’t allow being shown inside other websites, so it can’t be embedded here. Open it in a new tab, or browse the screenshots below.",
+    "previewOpen": "Open in a new tab",
+    "previewDevice": "Preview size",
+    "previewFrameTitle": "{name}, live website",
+    "gallery": "Screens",
+    "mobileTitle": "On the phone"
+  },
+  "Services": {
+    "label": "Services",
+    "title": "Services",
+    "intro": "Five ways we can help, from a new website to the systems that keep a business running. Every project is scoped to what you actually need.",
+    "benefits": "Why it matters",
+    "features": "What's included",
+    "faq": "Questions",
+    "cta": "Get a quote",
+    "note": "Pricing depends on scope. Tell us about your project and we'll prepare a tailored proposal.",
+    "ctaTitle1": "Not sure what",
+    "ctaTitle2": "you need?",
+    "ctaBody": "Describe your goal in a few lines. We'll help you find the simplest way to get there.",
+    "jump": "Services on this page",
+    "related": "Seen in",
+    "faqTitle": "Good to know"
+  },
+  "About": {
+    "label": "About",
+    "title1": "Independent",
+    "title2": "by design.",
+    "intro": "AJK Studio is an independent digital studio founded by Achraf Benaim and Juan Kepa Pérez, focused on building distinctive websites and interactive digital experiences for ambitious brands.",
+    "storyLabel": "The name",
+    "storyTitle": "A, J, K.",
+    "story1": "AJK are the initials of Achraf and Juan Kepa. Naming the studio after ourselves is a statement of responsibility: we both sign every project, so every detail matters.",
+    "story2": "The logo is two pieces joined by a line: the A on one side and, on the other, the J and the K sharing a single stem. The 3D sculpture on this site is one object, designed so that its front view reads A, its top view J and its side view K.",
+    "foundersLabel": "Who we are",
+    "foundersTitle": "Two people, one studio.",
+    "founders": {
+      "achraf": {
+        "role": "Co-founder · Design & development",
+        "bio": "Achraf is of Moroccan origin and works from Spain. Design and development under one roof, with direct contact from the first conversation to launch."
+      },
+      "kepa": {
+        "role": "Co-founder",
+        "bio": "Juan Kepa is the other half of AJK Studio: the J and the K in the name."
+      }
+    },
+    "photoPlaceholder": "Placeholder — professional photo coming soon",
+    "principlesLabel": "Principles",
+    "principlesTitle": "How we think",
+    "principles": {
+      "intention": {
+        "title": "Intention over decoration",
+        "text": "Every animation, colour and line has a reason to be there."
+      },
+      "craft": {
+        "title": "Craft in the details",
+        "text": "Typography, spacing, loading states, error messages: the small things are the experience."
+      },
+      "performance": {
+        "title": "Performance is design",
+        "text": "A beautiful site that loads slowly isn't beautiful. Speed and accessibility are part of the brief."
+      },
+      "honesty": {
+        "title": "Honest work",
+        "text": "Clear proposals, realistic timelines and no promises we can't keep."
+      }
+    },
+    "brandLabel": "Identity",
+    "brandTitle": "The logo system",
+    "brandIntro": "Squared letterforms in two pieces, the A and the JK, joined by a lime line that runs through both.",
+    "brand": {
+      "wordmark": "Wordmark",
+      "lockup": "Lockup",
+      "monogram": "Monogram",
+      "favicon": "Favicon",
+      "white": "White on ink",
+      "lime": "Lime on ink",
+      "ink": "Ink on paper"
+    },
+    "ctaTitle1": "Let's build",
+    "ctaTitle2": "yours."
+  },
+  "Contact": {
+    "label": "Contact",
+    "title1": "Let's talk about",
+    "title2": "your project.",
+    "intro": "Tell us what you have in mind. The more context you share, the more useful our first reply will be.",
+    "demoTitle": "Demo mode",
+    "demoText": "This form isn't connected to email yet: you can try it, but no message will be sent or stored. To reach us, write to <mail>{address}</mail> or message us on <wa>WhatsApp</wa>.",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "locationLabel": "Location",
+    "location": "Spain",
+    "languagesLabel": "Languages",
+    "languages": "English · Spanish",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "country": "Country",
+      "projectType": "Project type",
+      "budget": "Budget",
+      "description": "About the project",
+      "date": "Estimated date",
+      "optional": "Optional",
+      "required": "Required",
+      "placeholders": {
+        "name": "Your name",
+        "email": "you@company.com",
+        "company": "Company or brand",
+        "country": "Where are you based?",
+        "description": "Goals, references, pages you need, deadlines…",
+        "select": "Choose an option"
+      },
+      "projectTypes": {
+        "website": "Website",
+        "ecommerce": "Ecommerce",
+        "interactive": "Interactive / 3D experience",
+        "booking": "Booking system",
+        "automation": "Automation",
+        "other": "Other"
+      },
+      "budgets": {
+        "lt500": "Less than €500",
+        "500to1000": "€500–1,000",
+        "1000to2500": "€1,000–2,500",
+        "2500to5000": "€2,500–5,000",
+        "gt5000": "More than €5,000",
+        "unsure": "Not sure yet"
+      },
+      "consent": "I have read the <link>privacy policy</link> and agree to be contacted about this request.",
+      "submit": "Send request",
+      "sending": "Sending…",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Enter a valid email address.",
+        "min": "Please add a bit more detail (at least {min} characters).",
+        "max": "This is too long (maximum {max} characters).",
+        "consent": "You need to accept the privacy policy.",
+        "date": "Choose a date from today onwards.",
+        "summary": "Please review the highlighted fields.",
+        "generic": "Something went wrong. Please try again in a moment."
+      },
+      "success": {
+        "title": "Request sent",
+        "text": "Thank you, {name}. Your message has been delivered and you'll get a personal reply."
+      },
+      "demoSuccess": {
+        "title": "Demo mode: nothing was sent",
+        "text": "Your details passed validation, but this demo isn't connected to email, so the request was not sent or stored. To reach us, write to <mail>{address}</mail> or message us on <wa>WhatsApp</wa>."
+      },
+      "again": "Write another message",
+      "demoNote": "Demo mode: the request is validated but not sent."
+    }
+  },
+  "Legal": {
+    "template": "Template to complete",
+    "templateNote": "This page is a template. Replace the highlighted fields with the studio's real details and have it reviewed before publishing.",
+    "updated": "Last updated"
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "This page doesn't exist.",
+    "text": "The link may be broken, or the page may have moved.",
+    "home": "Back to home",
+    "work": "See our work"
+  }
+}
