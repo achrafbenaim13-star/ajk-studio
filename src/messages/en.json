@@ -7,7 +7,7 @@
     "workTitle": "Work",
     "workDescription": "Selected projects by AJK Studio: real websites designed and developed end to end, with live links and case studies.",
     "servicesTitle": "Services",
-    "servicesDescription": "Web design and development, ecommerce, interactive 3D experiences, booking systems and business automation by AJK Studio.",
+    "servicesDescription": "Web design and development, ecommerce, interactive 3D experiences, booking systems, business automation and loyalty cards by AJK Studio.",
     "aboutTitle": "About",
     "aboutDescription": "AJK Studio is an independent digital studio by Achraf Benaim and Juan Kepa Pérez, focused on distinctive websites and interactive digital experiences.",
     "contactTitle": "Contact",
@@ -122,6 +122,10 @@
       "automation": {
         "title": "Digital Automation",
         "text": "Forms, emails and workflows that take repetitive tasks off your plate."
+      },
+      "loyalty": {
+        "title": "Loyalty Cards",
+        "text": "Digital stamp cards your customers keep on their phone, with no app to download."
       }
     }
   },
@@ -270,7 +274,7 @@
   "Services": {
     "label": "Services",
     "title": "Services",
-    "intro": "Five ways we can help, from a new website to the systems that keep a business running. Every project is scoped to what you actually need.",
+    "intro": "Six ways we can help, from a new website to the systems that keep a business running. Every project is scoped to what you actually need.",
     "benefits": "Why it matters",
     "features": "What's included",
     "faq": "Questions",
@@ -282,6 +286,134 @@
     "jump": "Services on this page",
     "related": "Seen in",
     "faqTitle": "Good to know"
+  },
+  "LoyaltyDemo": {
+    "title": "Try it right here",
+    "intro": "Two phones, the customer’s and the shop’s. Pick a business and follow the steps.",
+    "shopLabel": "Type of business",
+    "stepsLabel": "Demo steps",
+    "reset": "Start again",
+    "phoneLabel": "Phone on show",
+    "customer": "Customer",
+    "shop": "Shop",
+    "customerPhone": "Customer’s phone",
+    "shopPhone": "Shop’s phone",
+    "note": "This is a simulation with made-up data: it creates no real cards, sends no messages and stores nothing.",
+    "shops": {
+      "cafe": {
+        "kind": "Café",
+        "name": "La Esquina",
+        "reward": "Free breakfast"
+      },
+      "barber": {
+        "kind": "Barber shop",
+        "name": "El Patio",
+        "reward": "Free haircut"
+      },
+      "nails": {
+        "kind": "Nails & beauty",
+        "name": "Nácar",
+        "reward": "Free manicure"
+      },
+      "pizza": {
+        "kind": "Pizzeria",
+        "name": "Masa Lenta",
+        "reward": "Free pizza"
+      },
+      "carwash": {
+        "kind": "Car wash",
+        "name": "Brillo",
+        "reward": "Free wash"
+      },
+      "clothes": {
+        "kind": "Clothes shop",
+        "name": "Hilo y Aguja",
+        "reward": "€10 voucher"
+      }
+    },
+    "steps": {
+      "scan": {
+        "name": "Scan",
+        "title": "The customer scans the poster",
+        "text": "The code sits on the counter. There is no app to download."
+      },
+      "join": {
+        "name": "Join",
+        "title": "They leave their details",
+        "text": "Name, phone and birthday. The offers box is optional and starts unticked."
+      },
+      "save": {
+        "name": "Save",
+        "title": "They save the card on their phone",
+        "text": "It stays in their Wallet, next to their other cards, with a first stamp as a gift."
+      },
+      "collect": {
+        "name": "Collect",
+        "title": "They buy and collect a stamp",
+        "text": "The shop reads the card with its phone and adds the stamp. The customer’s card updates by itself."
+      },
+      "redeem": {
+        "name": "Redeem",
+        "title": "They get their reward",
+        "text": "Once the card is full, the shop hands over the reward and the stamps go back to zero."
+      },
+      "return": {
+        "name": "Return",
+        "title": "A message to bring them back",
+        "text": "The shop picks the message and it reaches the phone of anyone who agreed to receive offers."
+      }
+    },
+    "count": "{count} of {goal}",
+    "left": "{count, plural, one {# stamp to go} other {# stamps to go}}",
+    "rewardReady": "Reward ready: {reward}",
+    "customerName": "Laura",
+    "poster": "{goal} stamps: {reward}",
+    "posterText": "Scan to get your {name} card",
+    "scanPoster": "Scan the poster",
+    "formTitle": "Your {name} card",
+    "form": {
+      "name": "Name",
+      "nameValue": "Laura",
+      "phone": "Phone",
+      "phoneValue": "600 000 000",
+      "birthday": "Birthday",
+      "birthdayValue": "14 May"
+    },
+    "offers": "I’d like to receive offers (optional)",
+    "create": "Create my card",
+    "ready": "All set, Laura. The first stamp is a gift.",
+    "keep": "Save to Wallet",
+    "updated": "{count} of {goal} stamps so far",
+    "thanks": "Reward handed over. Thanks for coming back!",
+    "openAlert": "Tap the message to open the card",
+    "reader": "Reader",
+    "waiting": "Once the customer has a card, it is read here.",
+    "bringCard": "Hold Laura’s card up.",
+    "stamped": "Stamp added. Look at Laura’s card.",
+    "redeemed": "Reward handed over. The card goes back to zero.",
+    "readCard": "Read card",
+    "readAgain": "Read again",
+    "addStamp": "Add a stamp",
+    "giveReward": "Hand over the reward",
+    "alertsTitle": "Messages",
+    "noCustomer": "You need a customer with a card to send a message.",
+    "noConsent": "Laura hasn’t ticked the offers box, so the shop can’t message her.",
+    "pickAlert": "Pick one and see it on Laura’s phone.",
+    "simulateConsent": "Simulate ticking it",
+    "alerts": {
+      "nearby": {
+        "when": "When they are nearby",
+        "message": "You’re right next door. Drop in for a stamp."
+      },
+      "away": {
+        "when": "After 30 days away",
+        "message": "We miss you. Come by this week."
+      },
+      "birthday": {
+        "when": "On their birthday",
+        "message": "Happy birthday, Laura! There’s a treat for you today."
+      }
+    }
   },
   "About": {
     "label": "About",
@@ -378,6 +510,7 @@
         "interactive": "Interactive / 3D experience",
         "booking": "Booking system",
         "automation": "Automation",
+        "loyalty": "Loyalty card",
         "other": "Other"
       },
       "budgets": {

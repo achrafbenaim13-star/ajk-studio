@@ -1,7 +1,7 @@
 import type { Localized } from './types';
 
 /**
- * The five services. Descriptions say what is done and how, never what results it
+ * The six services. Descriptions say what is done and how, never what results it
  * will bring: no guaranteed sales, rankings or conversion figures.
  * `related` links to real projects in src/data/projects where that service was used.
  */
@@ -229,6 +229,50 @@ export const services: Service[] = [
         'Paneles internos',
         'Presupuestos o documentos automáticos a partir de plantillas',
         'Documentación y traspaso',
+      ],
+    },
+    related: [],
+  },
+  {
+    // Its interactive demo is src/components/sections/LoyaltyDemo.tsx.
+    id: 'loyalty',
+    title: { en: 'Loyalty Cards', es: 'Tarjetas de fidelización' },
+    lead: {
+      en: 'The stamp card, on your customers’ phones and in your brand’s colours.',
+      es: 'La tarjeta de sellos de siempre, en el móvil de tus clientes y con los colores de tu marca.',
+    },
+    description: {
+      en: 'Your customer scans a code on the counter, saves the card in Apple Wallet or Google Wallet and collects a stamp with every purchase. You add the stamps from your phone and decide the reward.',
+      es: 'Tu cliente escanea un código en el mostrador, guarda la tarjeta en Apple Wallet o Google Wallet y suma un sello con cada compra. Tú pones los sellos desde tu móvil y decides el premio.',
+    },
+    benefits: {
+      en: [
+        'No app to download and no paper card to lose.',
+        'A reason to come back, always on your customer’s phone.',
+        'A direct way to reach the customers who agree to it.',
+      ],
+      es: [
+        'Sin apps que descargar ni tarjetas de cartón que se pierden.',
+        'Un motivo para volver, siempre en el móvil de tu cliente.',
+        'Una vía directa para avisar a los clientes que lo aceptan.',
+      ],
+    },
+    features: {
+      en: [
+        'Card designed with your logo and colours',
+        'Counter poster with a QR code',
+        'Stamp reader on the shop’s phone',
+        'Reward and number of stamps of your choice',
+        'Messages when nearby, after a while away or on birthdays',
+        'Offers only for those who agree to receive them',
+      ],
+      es: [
+        'Tarjeta diseñada con tu logo y tus colores',
+        'Cartel para el mostrador con código QR',
+        'Lector de sellos en el móvil del comercio',
+        'El premio y el número de sellos que elijas',
+        'Avisos al pasar cerca, tras un tiempo sin venir o en el cumpleaños',
+        'Ofertas solo para quien acepta recibirlas',
       ],
     },
     related: [],

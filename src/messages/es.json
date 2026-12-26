@@ -7,7 +7,7 @@
     "workTitle": "Proyectos",
     "workDescription": "Proyectos seleccionados de AJK Studio: webs reales diseñadas y desarrolladas de principio a fin, con enlace a la web publicada y caso de estudio.",
     "servicesTitle": "Servicios",
-    "servicesDescription": "Diseño y desarrollo web, tiendas online, experiencias 3D interactivas, sistemas de reservas y automatización para negocios.",
+    "servicesDescription": "Diseño y desarrollo web, tiendas online, experiencias 3D interactivas, sistemas de reservas, automatización y tarjetas de fidelización para negocios.",
     "aboutTitle": "Estudio",
     "aboutDescription": "AJK Studio es un estudio digital independiente de Achraf Benaim y Juan Kepa Pérez, centrado en webs con carácter propio y experiencias digitales interactivas.",
     "contactTitle": "Contacto",
@@ -122,6 +122,10 @@
       "automation": {
         "title": "Automatización digital",
         "text": "Formularios, emails y procesos que te quitan de encima el trabajo repetitivo."
+      },
+      "loyalty": {
+        "title": "Tarjetas de fidelización",
+        "text": "Tarjetas de sellos digitales que tus clientes guardan en el móvil, sin descargar ninguna app."
       }
     }
   },
@@ -270,7 +274,7 @@
   "Services": {
     "label": "Servicios",
     "title": "Servicios",
-    "intro": "Cinco formas de ayudarte, desde una web nueva hasta los sistemas que hacen funcionar un negocio. Cada proyecto se plantea según lo que de verdad necesitas.",
+    "intro": "Seis formas de ayudarte, desde una web nueva hasta los sistemas que hacen funcionar un negocio. Cada proyecto se plantea según lo que de verdad necesitas.",
     "benefits": "Por qué importa",
     "features": "Qué incluye",
     "faq": "Preguntas",
@@ -282,6 +286,134 @@
     "jump": "Servicios de esta página",
     "related": "Lo verás en",
     "faqTitle": "Conviene saber"
+  },
+  "LoyaltyDemo": {
+    "title": "Pruébala aquí mismo",
+    "intro": "Dos móviles, el del cliente y el del comercio. Elige un negocio y sigue los pasos.",
+    "shopLabel": "Tipo de negocio",
+    "stepsLabel": "Pasos de la demo",
+    "reset": "Empezar de nuevo",
+    "phoneLabel": "Móvil que se ve",
+    "customer": "Cliente",
+    "shop": "Comercio",
+    "customerPhone": "Móvil del cliente",
+    "shopPhone": "Móvil del comercio",
+    "note": "Es una simulación con datos inventados: no crea tarjetas reales, no envía mensajes y no guarda nada.",
+    "shops": {
+      "cafe": {
+        "kind": "Cafetería",
+        "name": "La Esquina",
+        "reward": "Desayuno gratis"
+      },
+      "barber": {
+        "kind": "Barbería",
+        "name": "El Patio",
+        "reward": "Corte gratis"
+      },
+      "nails": {
+        "kind": "Uñas y estética",
+        "name": "Nácar",
+        "reward": "Manicura gratis"
+      },
+      "pizza": {
+        "kind": "Pizzería",
+        "name": "Masa Lenta",
+        "reward": "Pizza gratis"
+      },
+      "carwash": {
+        "kind": "Lavado de coches",
+        "name": "Brillo",
+        "reward": "Lavado gratis"
+      },
+      "clothes": {
+        "kind": "Tienda de ropa",
+        "name": "Hilo y Aguja",
+        "reward": "Vale de 10 €"
+      }
+    },
+    "steps": {
+      "scan": {
+        "name": "Escanea",
+        "title": "El cliente escanea el cartel",
+        "text": "El código está en el mostrador. No hay que descargar ninguna app."
+      },
+      "join": {
+        "name": "Se apunta",
+        "title": "Deja sus datos",
+        "text": "Nombre, móvil y cumpleaños. La casilla de ofertas es opcional y va sin marcar."
+      },
+      "save": {
+        "name": "La guarda",
+        "title": "Guarda la tarjeta en su móvil",
+        "text": "Se queda en el Wallet, junto a sus otras tarjetas, y ya lleva un sello de regalo."
+      },
+      "collect": {
+        "name": "Suma",
+        "title": "Compra y suma un sello",
+        "text": "El comercio lee la tarjeta con su móvil y pone el sello. La tarjeta del cliente se actualiza sola."
+      },
+      "redeem": {
+        "name": "Canjea",
+        "title": "Consigue su premio",
+        "text": "Con la tarjeta completa, el comercio entrega el premio y los sellos vuelven a cero."
+      },
+      "return": {
+        "name": "Vuelve",
+        "title": "Un aviso para que vuelva",
+        "text": "El comercio elige el aviso y le llega al móvil a quien ha aceptado recibir ofertas."
+      }
+    },
+    "count": "{count} de {goal}",
+    "left": "{count, plural, one {Te falta # sello} other {Te faltan # sellos}}",
+    "rewardReady": "Premio listo: {reward}",
+    "customerName": "Laura",
+    "poster": "{goal} sellos: {reward}",
+    "posterText": "Escanea y consigue tu tarjeta de {name}",
+    "scanPoster": "Escanear el cartel",
+    "formTitle": "Tu tarjeta de {name}",
+    "form": {
+      "name": "Nombre",
+      "nameValue": "Laura",
+      "phone": "Móvil",
+      "phoneValue": "600 000 000",
+      "birthday": "Cumpleaños",
+      "birthdayValue": "14 de mayo"
+    },
+    "offers": "Quiero recibir ofertas (opcional)",
+    "create": "Crear mi tarjeta",
+    "ready": "Lista, Laura. El primer sello es un regalo.",
+    "keep": "Guardar en el Wallet",
+    "updated": "Lleva {count} de {goal} sellos",
+    "thanks": "Premio entregado. ¡Gracias por volver!",
+    "openAlert": "Toca el aviso para abrir la tarjeta",
+    "reader": "Lector",
+    "waiting": "Cuando el cliente tenga su tarjeta, se lee aquí.",
+    "bringCard": "Acerca la tarjeta de Laura.",
+    "stamped": "Sello puesto. Mira la tarjeta de Laura.",
+    "redeemed": "Premio entregado. La tarjeta vuelve a cero.",
+    "readCard": "Leer tarjeta",
+    "readAgain": "Leer otra vez",
+    "addStamp": "Poner un sello",
+    "giveReward": "Entregar el premio",
+    "alertsTitle": "Avisos",
+    "noCustomer": "Hace falta un cliente con tarjeta para enviar un aviso.",
+    "noConsent": "Laura no ha marcado la casilla de ofertas, así que no se le puede escribir.",
+    "pickAlert": "Elige uno y míralo en el móvil de Laura.",
+    "simulateConsent": "Simular que la marca",
+    "alerts": {
+      "nearby": {
+        "when": "Al pasar cerca",
+        "message": "Estás al lado. Pásate y suma un sello."
+      },
+      "away": {
+        "when": "Tras 30 días sin venir",
+        "message": "Te echamos de menos. Ven esta semana."
+      },
+      "birthday": {
+        "when": "El día de su cumpleaños",
+        "message": "¡Felicidades, Laura! Hoy tienes un detalle."
+      }
+    }
   },
   "About": {
     "label": "Estudio",
@@ -378,6 +510,7 @@
         "interactive": "Experiencia interactiva / 3D",
         "booking": "Sistema de reservas",
         "automation": "Automatización",
+        "loyalty": "Tarjeta de fidelización",
         "other": "Otro"
       },
       "budgets": {

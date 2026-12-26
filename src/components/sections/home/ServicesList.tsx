@@ -7,9 +7,9 @@ import { ArrowLink } from '@/components/ui/Button';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { pad } from '@/lib/utils';
 
-const ITEMS = ['webDesign', 'webDevelopment', 'ecommerce', 'interactive3d', 'booking', 'automation'] as const;
+const ITEMS = ['webDesign', 'webDevelopment', 'ecommerce', 'interactive3d', 'booking', 'automation', 'loyalty'] as const;
 
-/** Six services as editorial rows; hovering a row fills it and slides its title. */
+/** Seven services as editorial rows; hovering a row fills it and slides its title. */
 export async function ServicesList() {
   const t = await getTranslations('ServicesTeaser');
 

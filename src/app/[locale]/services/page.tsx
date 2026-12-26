@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { Reveal } from '@/components/animations/Reveal';
 import { SplitReveal } from '@/components/animations/SplitReveal';
+import { LoyaltyDemo } from '@/components/sections/LoyaltyDemo';
 import { PageCta } from '@/components/sections/PageCta';
 import { PageHeader } from '@/components/sections/PageHeader';
 import { ArrowLink, ButtonLink } from '@/components/ui/Button';
@@ -103,6 +104,12 @@ export default async function ServicesPage({ params }: PageProps<'/[locale]/serv
                   )}
                 </div>
               </div>
+
+              {service.id === 'loyalty' && (
+                <Reveal className="md:col-span-12">
+                  <LoyaltyDemo />
+                </Reveal>
+              )}
             </div>
           </section>
         );

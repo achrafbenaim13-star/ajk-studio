@@ -175,6 +175,13 @@ permita mostrarse en iframes:
   enlace sobre su captura, y las capturas siguen más abajo. Para activarla, quita esa cabecera en el proyecto de GOAT o
   cámbiala por `Content-Security-Policy: frame-ancestors 'self' https://<dominio-de-abh-studio>` y pon `embeddable: true`.
 
+## Demo de la tarjeta de fidelización
+
+`src/components/sections/LoyaltyDemo.tsx`, dentro del servicio «Tarjetas de fidelización» de la página de servicios. Simula
+los dos móviles, el del cliente y el del comercio, en seis pasos. Los textos están en `LoyaltyDemo` (`src/messages`) y los
+negocios de ejemplo son inventados. No crea tarjetas reales en Apple Wallet ni Google Wallet, no envía mensajes y no
+guarda nada.
+
 ## SEO
 
 - Título, descripción, canonical, `hreflang` (en, es, x-default) y Open Graph/Twitter en cada página.

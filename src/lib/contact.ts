@@ -4,7 +4,7 @@ import { z } from 'zod';
  * Contact form contract, shared by the form (client) and the API route (server).
  * Error messages are translation keys (Contact.form.errors.*), resolved in the form.
  */
-export const PROJECT_TYPES = ['website', 'ecommerce', 'interactive', 'booking', 'automation', 'other'] as const;
+export const PROJECT_TYPES = ['website', 'ecommerce', 'interactive', 'booking', 'automation', 'loyalty', 'other'] as const;
 export const BUDGETS = ['lt500', '500to1000', '1000to2500', '2500to5000', 'gt5000', 'unsure'] as const;
 
 export const LIMITS = {
